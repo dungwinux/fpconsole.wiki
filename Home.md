@@ -1,11 +1,9 @@
 Welcome to the fpconsole wiki!
 
-##About var
-    // dir is a string locate the path to Free Pascal Compiler (ex. C:\path\to\fpc\fpc.exe on Windows)
-    // fname's value is the file name (without file extension) of 
-    //     the Pascal source code file (& its object & executable files) that the program deals with
-    // tmp is a string locate the path of the program's temporary folder, where the code compiled, 
-    // under a directory specified by TEMP (on Windows) and /tmp on Linux
+## About var
+- dir is a string locate the path to Free Pascal Compiler (ex. C:\path\to\fpc\fpc.exe on Windows)
+- fname is the file name (without file extension) of the Pascal source code file (& its object & executable files) that the program deals with
+- tmp is a string locate the path of the program's temporary folder, where the code compiled, under a directory specified by TEMP (on Windows) and /tmp on Linux
 
 ## procedure ReadDat
 Reading data from .dat files and write a complete Pascal source code to the temp source code file
