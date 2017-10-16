@@ -7,7 +7,7 @@ Follow below headers to find the perfect help or look into the sidebar beside to
 - What is FPConsole ?
 > FPConsole is a tool that helps you directly write codes and get output with the Free Pascal Compiler (you can download it [here](https://freepascal.org/)). In other words, it is a debugging tool.
 - _**Moore**_ details
-> To make it easy, you can directly compile code as the argument or write it in a file. If that's not enough, go have a look at **[Feature](https://github.com/dungwinux/fpconsole/wiki/Home/_edit#feature)**
+> To make it easy, you can directly compile code as the argument or write it in a file. If that's not enough, go have a look at **[Feature](https://github.com/dungwinux/fpconsole/wiki#feature)**
 - As what you said, how can I compile code from source file ?
 > Use `./fpconsole -f [Any File with any Extension]`
 - No, I want to compile from a complete code source
