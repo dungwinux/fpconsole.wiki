@@ -1,7 +1,7 @@
 ## Welcome to the FPConsole Wiki!  
 Everything about FPConsole starts here
 # What is FPConsole?
-FPConsole is a debug tool for FPConsole, started by [@dungwinux](https://github.com/dungwinux) in February 2017. He saw lots of debugging tools for many programming languages, but didn't see one for Pascal, so he thought of making one for Pascal developers.  
+FPConsole is a debug tool for Pascal, started by [@dungwinux](https://github.com/dungwinux) in February 2017. He saw lots of debugging tools for many programming languages, but didn't see one for Pascal, so he thought of making one for Pascal developers.  
 FPConsole's main function is to give instant output from the user's code as input. You can provide your Pascal code as input by passing it as argument(s) or write it in a file and get the output from there instead. Reference the [instructions](Instructions).  
 Currently, the latest version of FPConsole is **1.5**.
 # Features
