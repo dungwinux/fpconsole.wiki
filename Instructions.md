@@ -1,5 +1,16 @@
 Instructions page for FPConsole. Alternatively, you can also see the instructions [here](https://github.com/dungwinux/fpconsole#instructions). Instructions in this wiki page have more details but that's it.  
 In this wiki page, we will assume that you call FPConsole from the terminal using `fpconsole`. Each terminal has its own way of calling a program (i.e. In PowerShell, it's `.\fpconsole`. In Linux terminal, it's `./fpconsole`). So if you see an example like `fpconsole -fs myfile.pas` and you are using PowerShell, consider typing `.\fpconsole -fs myfile.pas` to get the example to work.
+## Table of contents
+1. [Generic options](#generic-options)
+2. [Passing a Pascal command as argument](#passing-a-pascal-command-as-argument)
+3. [Execute Pascal commands in a text file](#execute-pascal-commands-in-a-text-file)
+4. [Compile and execute a Pascal source file](#compile-and-execute-a-pascal-source-file)
+5. [Create a new Pascal source file, edit it, and run it](#create-a-new-pascal-source-file-edit-it-and-run-it)
+6. [Creating additional files](#creating-additional-files)
+    1. [Specifying Pascal units](#specifying-pascal-units)
+    2. [Specifying user-defined types](#specifying-user-defined-types)
+    3. [Specifying constants](#specifying-constants)
+    4. [Specifying variables](#specifying-variables)
 ## Generic options
 FPConsole 1.5 does not have any generic option.  
 However, in version 1.2.2 and 1.3, there is a generic option `-h`, which prints out FPConsole's help page, and then FPConsole terminates:
@@ -74,7 +85,7 @@ The rest is ignored. You understand it now anyway.
 Execution Time: 0.0109999906271696 s
 Process Exited with Exit code 0
 ```
-## Compile & Execute a Pascal source file
+## Compile and execute a Pascal source file
 ```
 fpconsole -fs [filename]
 ```
