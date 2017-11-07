@@ -1,6 +1,13 @@
+# Downloads
 FPConsole's downloads here, sorted by latest.  
 You can, as well, visit the [Releases](https://github.com/dungwinux/fpconsole/releases) page.  
 **IMPORTANT NOTE**: FPConsole needs the Free Pascal Compiler (FPC) in order to work. You can download FPC [here](https://freepascal.org/).
+## Quick navigation
+1. [Version 1.5](#version-15)
+2. [Version 1.3](#version-13)
+3. [Version 1.2.2](#version-122)
+4. [Version 1.1 Final](#version-11-final)
+5. [First Official Release](#first-official-release-version-11)
 ## Version 1.5
 [**Windows**](https://github.com/dungwinux/fpconsole/releases/download/v1.5/fpconsole-v1.5-windows.zip)  
 [**Linux**](https://github.com/dungwinux/fpconsole/releases/download/v1.5/fpconsole-v1.5-linux.zip)  
