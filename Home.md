@@ -15,5 +15,5 @@ FPConsole enables its users to...
 [FPConsole on GitHub](https://github.com/dungwinux/fpconsole)  
 [FPConsole on SourceForge](https://sourceforge.net/projects/fpconsole)
 # Wiki's Index
-[Downloads](downloads.md)  
-[Instructions](instructions.md)
+[Downloads](Downloads)  
+[Instructions](Instructions)
