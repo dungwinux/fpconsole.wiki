@@ -1,4 +1,3 @@
-# Downloads
 FPConsole's downloads here, sorted by latest.  
 You can, as well, visit the [Releases](https://github.com/dungwinux/fpconsole/releases) page.  
 **IMPORTANT NOTE**: FPConsole needs the Free Pascal Compiler (FPC) in order to work. You can download FPC [here](https://freepascal.org/).
