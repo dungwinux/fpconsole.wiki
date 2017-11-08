@@ -104,7 +104,7 @@ This switch is only available in FPConsole version 1.5.
 In case your Pascal code needs certain units, user-defined types, constants, or variables, then as an alternative of editing the source file, you can also specify them by creating additional files.
 ### Specifying Pascal units
 To specify Pascal units that your code needs, create a file and name it `_unit.dat`, and write the name of those units there, each seperate with a comma, and the file needs to be ended with a comma, as well.  
-By default, FPConsole imports two units, `CRT` and `SysUtils`, for you, so you don't need to specify them. But, if you were to execute a Pascal command that used another unit, say, the `DOS` unit, you could specify that unit in `_unit.dat`.  
+By default, FPConsole imports some units for you, so you don't need to specify them (In version 1.5, FPConsole imports `CRT` and `SysUtils` by default. In earlier versions, it imports `CRT` only). But, if you were to execute a Pascal command that used another unit, say, the `DOS` unit, you could specify that unit in `_unit.dat`.  
 For instance, the `GetEnv` function is one of the `DOS` unit's functions. If you type `fpconsole "Writeln(GetEnv('PATH'))"` without specifying the `DOS` unit in `_unit.dat`, you will get compile error:
 ```bash
 $ ./fpconsole "Writeln(GetEnv('PATH'))"
@@ -143,7 +143,7 @@ Below is an example of a `_type.dat` file:
 A = Array[1..100] of Integer;
 Date = Integer;
 ```
-By default, FPConsole specifies `_Int` as a user-defined type `Integer`.
+By default, in version 1.5, FPConsole specifies `_Int` as a user-defined type `Integer`, and in earlier versions, it specifies `Int` as a user-defined type `Integer`.
 ### Specifying constants
 Constants can be specified in the text file `_const.dat`.  
 For example, let this be the content of our `_const.dat`:
@@ -163,11 +163,11 @@ The answer to everything is: 42
 Execution Time: 0.0099998200312257 s
 Process Exited with Exit code 0
 ```
-By default, FPConsole specifies `_Def` with a string value named `FPConsole` as a constant.
+By default, in version 1.5, FPConsole specifies `_Def` with a string value named `FPConsole` as a constant, and in earlier versions, it specifies `_Default` with a string value named `FPConsole`.
 ### Specifying variables
 Variables can be specified in the text file `_var.dat`. Below is an example of the content of that file:
 ```
 s: String;
 i, j, m, n: Integer;
 ```
-By default, FPConsole specifies `_boo` as a boolean variable.
+By default, in version 1.5, FPConsole specifies `_boo` as a boolean variable. In the first official release and version 1.1 final, however, FPConsole specifies `_nuStr` as a string, `_nInt` as an integer, and `_nReal` as a real number, by default. In version 1.2.2 and 1.3, it keeps defining those variables, plus `_nText` as a `text`.
