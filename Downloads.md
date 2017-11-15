@@ -2,11 +2,35 @@ FPConsole's downloads here, sorted by latest.
 You can, as well, visit the [Releases](https://github.com/dungwinux/fpconsole/releases) page.  
 **IMPORTANT NOTE**: FPConsole needs the Free Pascal Compiler (FPC) in order to work. You can download FPC [here](https://freepascal.org/).
 ## Quick navigation
-1. [Version 1.5](#version-15)
-2. [Version 1.3](#version-13)
-3. [Version 1.2.2](#version-122)
-4. [Version 1.1 Final](#version-11-final)
-5. [First Official Release](#first-official-release-version-11)
+1. [Version 1.5.1](#version-151)
+2. [Version 1.5](#version-15)
+3. [Version 1.3](#version-13)
+4. [Version 1.2.2](#version-122)
+5. [Version 1.1 Final](#version-11-final)
+6. [First Official Release](#first-official-release-version-11)
+## Version 1.5.1
+[**Windows**](https://github.com/dungwinux/fpconsole/releases/download/v1.5.1/fpconsole-v1.5.1-windows.zip)  
+[**Linux**](https://github.com/dungwinux/fpconsole/releases/download/v1.5.1/fpconsole-v1.5.1-linux.zip)
+### Change log
+- Fix `SysFind` function which didn't work properly
+- Add icon
+### Checksums
+#### Windows
+##### i386
+- MD5: ee535df16d18ce04f2d4f61b44afe629
+- SHA1: 6ed69ad7d28d87c0bdfe22b8ca31509af3258128
+
+#### x86_64
+- MD5: 739e9e8b75e95abd77991abc76b57f9e
+- SHA1: cc3f27d6c3462f1ac0194379714b4eeeaa01c96f
+#### Linux
+##### i386
+- MD5: dbfd8b863b746ae95e309829838a305c
+- SHA1: 907617dfa7865b0e601b7282387961ff3a637a28
+
+##### x86_64
+- MD5: d1e5fe984b97191ef987589183d9a0db
+- SHA1: e45083d543a55762d70cadffd78161343b255002
 ## Version 1.5
 [**Windows**](https://github.com/dungwinux/fpconsole/releases/download/v1.5/fpconsole-v1.5-windows.zip)  
 [**Linux**](https://github.com/dungwinux/fpconsole/releases/download/v1.5/fpconsole-v1.5-linux.zip)  
