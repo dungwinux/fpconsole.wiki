@@ -98,7 +98,7 @@ Example: `./fpconsole -fs fpconsole.pas -fs fpconsole.pas`
 ```
 fpconsole -fe
 ```
-Using the switch `-fe` creates a new Pascal source file in the program's temporary file folder, and open the default text editor on your operating system to edit it (On Windows, it's Notepad. On Linux, it's nano.). Upon exiting the editor, FPConsole will compile that source file and run it.  
+Using the switch `-fe` creates a new Pascal source file in the program's temporary file folder, and open the default text editor on your operating system to edit it (On Windows, it's Notepad. On GNU/Linux, it's nano.). Upon exiting the editor, FPConsole will compile that source file and run it.  
 This switch is only available in FPConsole version 1.5.
 ## Creating additional files
 In case your Pascal code needs certain units, user-defined types, constants, or variables, then as an alternative of editing the source file, you can also specify them by creating additional files.
